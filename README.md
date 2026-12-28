@@ -55,6 +55,11 @@ You can try these already, but expect missing pieces and changes.
 2. Choose your own disc or disc image when it asks.
 3. Play. The launcher tells you when there is a new version.
 
+## Contributors
+
+- [rashidmoviestar](https://github.com/rashidmoviestar)
+- [Claude](https://claude.ai), Anthropic's AI model
+
 ## Good to know
 
 This is a fan project. It is not made, approved or supported by Sony Interactive Entertainment or the game's developers. Twisted Metal is a trademark of its owner.
