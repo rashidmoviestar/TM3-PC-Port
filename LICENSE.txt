@@ -1,0 +1,23 @@
+TM3 PC Port License
+Copyright (c) 2026 rashidmoviestar. All rights reserved.
+
+This license covers the original code and assets created for the TM3 PC Port
+("the Work"). It does not cover Twisted Metal III itself, which belongs to its
+owners, or third-party libraries and fonts, which keep their own licenses.
+
+1. You may download, install and use the official releases for free.
+
+2. Without my written permission you may not copy, modify, re-upload or sell
+   the Work, or use any part of it in another project.
+
+3. Exception: you may make and share mods and maps for the TM3 PC Port, as
+   long as they are free and do not include the original game's files.
+
+4. Nothing here limits rights that the law, or the terms of the site hosting
+   the Work, give you and that a license cannot take away.
+
+5. The Work is provided "as is", without warranty of any kind. I am not liable
+   for any damage arising from its use.
+
+To ask for permission, open an issue at
+https://github.com/rashidmoviestar/TM3-PC-Port
